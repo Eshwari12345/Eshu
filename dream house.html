@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ESHU Luxury Villas</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Montserrat:wght@500;600&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: #0b0f1a;
+    color: white;
+    scroll-behavior: smooth;
+}
+
+/* 🎬 INTRO SCREEN */
+#intro {
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    background: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    animation: fadeOut 3s forwards 2.5s;
+}
+
+/* ✨ INTRO TEXT ANIMATION */
+#intro h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 60px;
+    color: #00e5ff;
+    letter-spacing: 6px;
+    text-shadow: 0 0 20px #00e5ff, 0 0 40px #00e5ff;
+    animation: zoomIn 2s ease-in-out;
+}
+
+/* 🔥 zoom animation */
+@keyframes zoomIn {
+    0% {
+        transform: scale(0.5);
+        opacity: 0;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* 🌙 fade out intro */
+@keyframes fadeOut {
+    to {
+        opacity: 0;
+        visibility: hidden;
+    }
+}
+
+/* NAVBAR */
+header {
+    position: fixed;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    color: #00e5ff;
+    font-size: 26px;
+    letter-spacing: 3px;
+}
+
+nav a {
+    color: white;
+    margin: 0 12px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #00e5ff;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background: url('https://images.unsplash.com/photo-1613977257363-707ba9348227') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    padding-left: 60px;
+    position: relative;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    top: 0;
+    left: 0;
+}
+
+.hero-content {
+    position: relative;
+    max-width: 500px;
+    z-index: 1;
+}
+
+.hero h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 55px;
+}
+
+.btn {
+    padding: 12px 25px;
+    background: #00e5ff;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 30px;
+    margin-top: 15px;
+}
+
+/* SECTIONS */
+.section {
+    padding: 80px 50px;
+}
+
+.section h2 {
+    font-family: 'Montserrat';
+    color: #00e5ff;
+}
+
+/* CARDS */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    width: 300px;
+    background: #141826;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: scale(1.06);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card h3 {
+    padding: 10px;
+}
+
+/* CONTACT */
+.contact-box {
+    background: #141826;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 400px;
+}
+
+input, textarea {
+    width: 100%;
+    margin: 8px 0;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #111;
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🎬 INTRO ANIMATION -->
+<div id="intro">
+    <h1>ESHU VILLA</h1>
+</div>
+
+<!-- NAV -->
+<header>
+    <div class="logo">ESHU VILLAS</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#designs">Designs</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Luxury Dream Villas</h1>
+        <p>Design your world-class home with ESHU premium architecture.</p>
+        <button class="btn">Explore Designs</button>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+    <h2>About ESHU Villas</h2>
+    <p>
+        ESHU Luxury Villas is a premium real estate design concept focused on modern architecture,
+        elegant interiors, and world-class villa living experiences.A dream house is more than just a building—it is a personal world designed with comfort, luxury, and emotions.
+ It reflects your lifestyle, personality, and vision of perfect living.
+ From elegant architecture to modern interiors, every corner of a dream home is crafted to bring peace, beauty, and happiness into daily life. 
+Large open spaces, natural lighting, infinity pools, stylish bedrooms, and smart home features together create a living experience that feels truly extraordinary.
+ At ESHU Luxury Villas, we believe a dream house is not just where you live,
+ but where your dreams come alive with comfort and class.
+    </p>
+</section>
+
+<!-- DESIGNS -->
+<section class="section" id="designs">
+    <h2>Our Designs</h2>
+
+    <div class="cards">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511"> <h3>Modern Interior</h3>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1613977257363-707ba9348227">
+            <h3>pool villa</h3>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb">
+            <h3>open sapce</h3>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+    <h2>Contact Us</h2>
+
+    <div class="contact-box">
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+        <textarea rows="4" placeholder="Your Message"></textarea>
+        <button class="btn">Send Message</button>
+
+        <p style="margin-top:10px;">
+            📧 eshuvillas@gmail.com <br>
+            📞 +91 98765 43210
+        </p>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    © 2026 ESHU Luxury Villas
+</footer>
+
+</body>
+</html>
